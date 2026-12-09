@@ -1,0 +1,19 @@
+appId: com.vblast.flipaclip
+env:
+    TEXT: "This a text added"
+---
+- tapOn:
+    id: "ic_frame_corners_24"
+- tapOn:
+    id: "ic_drawtool_text"
+- tapOn:
+    point: 50%,50%
+- inputText: ${TEXT}
+- tapOn: "Insert"
+- swipe:
+    start: 45%,%50
+    end: 45%,70%
+    duration: 400
+- tapOn:
+    point: 50%,50%
+- assertVisible: Add audio

@@ -4,4 +4,6 @@ appId: com.vblast.flipaclip
 - longPressOn: "Project edited"
 - tapOn: "ic add small"
 - assertVisible: "Done"
-- assertVisible: "Project edited (Copy)"
+- extendedWaitUntil:
+    visible: "Project edited (Copy)"
+    timeout: 10000

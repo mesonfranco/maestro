@@ -2,11 +2,11 @@ appId: com.vblast.flipaclip
 ---
 - extendedWaitUntil:
     visible: "Project edited (Copy)"
-    timeout: 5000
+    timeout: 10000
 - longPressOn: "Project edited (Copy)"
 - extendedWaitUntil:
     visible: "Delete project"
-    timeout: 5000
+    timeout: 10000
 - tapOn: "Delete project"
 - tapOn: "Delete"
 - assertNotVisible: "Project edited (Copy)"

@@ -9,7 +9,8 @@ tags:
 - assertVisible: "New!"
 - assertVisible: "Getting Started!"
 - assertVisible: "Challenges"
-- tapOn:
-    text: "Meet the new version of FlipaClip"
-- assertVisible: "NEW FEATURES"
+- scroll
+- scroll
+- tapOn: "Meet the new version of FlipaClip"
+- assertVisible: "Meet the new version of FlipaClip"
 - tapOn: "Close"

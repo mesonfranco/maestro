@@ -1,0 +1,6 @@
+appId: com.vblast.flipaclip
+---
+- tapOn:
+    id: "ic_drawtool_colorfill"
+- tapOn:
+    point: 50%,50%

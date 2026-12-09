@@ -1,0 +1,7 @@
+appId: com.vblast.flipaclip
+---
+# Undo the erase
+- repeat:
+    times: 4
+    commands:
+      - tapOn: "Undo"
