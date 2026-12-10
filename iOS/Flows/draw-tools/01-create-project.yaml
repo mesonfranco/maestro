@@ -1,9 +1,4 @@
 appId: com.vblast.flipaclip
 ---
-- startRecording:
-    path: brush_tool_evidence
-    label: "Evidencia del pincel"
-    optional: true
 - runFlow: "../../features/settings/layout-v3.yaml"
 - runFlow: "../../features/project/create-generic-project.yaml"
-- stopRecording

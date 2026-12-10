@@ -2,9 +2,13 @@ appId: com.vblast.flipaclip
 ---
 - launchApp: com.vblast.flipaclip
 - tapOn: "DISCOVER"
-- assertVisible: "New!"
-- assertVisible: "Getting Started!"
-- tapOn: "Meet the new version of FlipaClip"
 - extendedWaitUntil:
-    visible: "Meet the new version of FlipaClip"
+    visible: "New!"
     timeout: 10000
+- assertVisible: "Getting Started!"
+- assertVisible: "Challenges"
+- scroll
+- scroll
+- tapOn: "Meet the new version of FlipaClip"
+- assertVisible: "Meet the new version of FlipaClip"
+
