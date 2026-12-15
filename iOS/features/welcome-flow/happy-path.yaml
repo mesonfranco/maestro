@@ -26,9 +26,9 @@ permission:
 - tapOn:
     point: "15, 70"
 - extendedWaitUntil:
-    visible: "What brings you to FlipaClip?"
+    visible: "Have you animated before?"
     timeout: 10000
-- tapOn: "I want to learn how to animate"
+- tapOn: "Nope. I'm just getting started 🌱"
 - tapOn: "Continue"
 - extendedWaitUntil:
     visible: "Make your first animation!"

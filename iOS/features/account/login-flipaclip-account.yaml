@@ -21,6 +21,7 @@ env:
     visible: "Profile"
     timeout: 1000
 - tapOn: "Profile"
+- waitForAnimationToEnd
 - extendedWaitUntil:
     visible: "First name"
     timeout: 10000

@@ -1,0 +1,10 @@
+appId: com.vblast.flipaclip
+---
+- tapOn:
+    id: "ic_drawtool_lasso"
+- tapOn:
+    id: "ic_drawtool_lasso"
+    repeat: 4
+    delay: 100
+- tapOn:
+    id: "ic_trash_simple_24"

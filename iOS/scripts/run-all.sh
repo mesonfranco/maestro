@@ -14,4 +14,7 @@ echo "▶️ New FC tools test running"
 echo "▶️ Legacy tools test running"
 ./iOS/scripts/legacy-tools-test.sh
 
+# 4. Ejecuta el cuarto script
+echo "▶️ Draw tools test running"
+./iOS/scripts/draw-tools-test.sh
 echo "✅ All flows ran successfully. Check the reports in iOS/reports/ for details."

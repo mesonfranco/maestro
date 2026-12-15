@@ -24,9 +24,9 @@ tags:
 - tapOn:
     id: "closeAction"
 - extendedWaitUntil:
-        visible: "What brings you to FlipaClip?"
-        timeout: 5000
-- tapOn: "I want to learn how to animate"
+    visible: "Have you animated before?"
+    timeout: 10000
+- tapOn: "Nope. I'm just getting started 🌱"
 - tapOn: "Continue"
 - extendedWaitUntil:
         visible: "Make your first animation!"
