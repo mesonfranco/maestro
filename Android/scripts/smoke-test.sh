@@ -1,4 +1,4 @@
-maestro test Android/Flows/smoke-flow/ --device 29211FDH2006X3 --config "Android/configs/config-order-smoke-flows.yaml" --format html-detailed --output Android/reports/smoke-test-report.html
+maestro test Android/flows/smoke-flow/ --device 29211FDH2006X3 --config "Android/configs/config-order-smoke-flows.yaml" --format html-detailed --output Android/reports/smoke-test-report.html
 # 2. Extraemos la versión y build de la app instalada en el dispositivo
 APP_PACKAGE="com.vblast.flipaclip"
 APP_VERSION=$(adb -s 29211FDH2006X3 shell dumpsys package $APP_PACKAGE | grep versionName | head -n 1 | cut -d= -f2)

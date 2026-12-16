@@ -7,4 +7,4 @@ appId: com.vblast.flipaclip
 - tapOn:
     point: 0%,13%
 - assertNotVisible: "Smudge"
-- assertNotVisible: :"Blur"
+- assertNotVisible: "Blur"

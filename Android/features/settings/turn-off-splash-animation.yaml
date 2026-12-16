@@ -1,0 +1,18 @@
+appId: com.vblast.flipaclip
+tags:
+  - settings
+---
+- launchApp: com.vblast.flipaclip
+- tapOn: "Settings"
+- tapOn: "App Settings"
+- runFlow: 
+    when: 
+        visible:
+            id: "switch_button"
+            checked: true
+    commands: 
+        - tapOn:
+            id: "switch_button"
+- assertVisible:
+    id: "switch_button"
+    checked: false

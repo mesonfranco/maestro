@@ -8,7 +8,7 @@ env:
     duration: 500
 - swipe:
     start: "25%, 25%"
-    end: "87%, %87"
+    end: "87%, 87%"
     duration: 500
 - tapOn: Share
 - tapOn: "Name your movie"

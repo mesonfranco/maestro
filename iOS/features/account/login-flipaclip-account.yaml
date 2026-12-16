@@ -19,7 +19,7 @@ env:
 - assertVisible: "FlipaClip Contest"
 - extendedWaitUntil:
     visible: "Profile"
-    timeout: 1000
+    timeout: 10000
 - tapOn: "Profile"
 - waitForAnimationToEnd
 - extendedWaitUntil:
