@@ -1,4 +1,4 @@
-appId: com.example.app
+appId: com.vblast.flipaclip
 ---
 - runFlow: "../project/create-generic-project.yaml"
 - extendedWaitUntil:

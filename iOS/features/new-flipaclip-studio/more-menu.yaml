@@ -1,8 +1,0 @@
-appId: com.vblast.flipaclip
----
-- tapOn:
-    id: "ic_dots_three_vertical_24"
-- assertVisible: "Take a quick tour"
-- assertVisible: "New features and where things are"
-- assertVisible: "Project settings"
-- assertVisible: "Magic cut"

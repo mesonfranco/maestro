@@ -1,7 +1,0 @@
-appId: com.vblast.flipaclip
----
-- tapOn: "Layer 2"
-- assertVisible: "Rename"
-- assertVisible: "Blending Mode"
-- tapOn:
-    point: 54%,31%

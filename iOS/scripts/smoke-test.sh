@@ -21,7 +21,7 @@ FECHA_ACTUAL=$(date +"%Y-%m-%d_%H-%M")
 maestro --device "$DEVICE_ID" test --config "iOS/configs/config-order-smoke-flows.yaml" \
   --format html-detailed \
   --output "iOS/reports/smoke-test.html"  \
-  iOS/Flows/smoke-flow/
+  iOS/flows/smoke-flow/
 
 echo "📊 ¡Pruebas terminadas! Extrayendo versión real de la app..."
 

@@ -17,7 +17,7 @@ FECHA_ACTUAL=$(date +"%Y-%m-%d_%H-%M")
 maestro --device "$DEVICE_ID" test --config "iOS/configs/config-order-draw-tools.yaml" \
   --format html-detailed \
   --output "iOS/reports/draw-tools-test.html"  \
-  iOS/Flows/draw-tools/
+  iOS/flows/draw-tools/
 
 
 APP_BUNDLE_ID="com.vblast.flipaclip"

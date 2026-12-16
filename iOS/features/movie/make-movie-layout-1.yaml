@@ -1,4 +1,4 @@
-appId: com.example.app
+appId: com.vblast.flipaclip
 env:
     MOVIE_NAME: "Movie "
 ---

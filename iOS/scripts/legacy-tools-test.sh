@@ -23,7 +23,7 @@ echo "🚀 Iniciando la suite de pruebas en el dispositivo: $DEVICE_ID"
 maestro --device "$DEVICE_ID" test --config "iOS/configs/config-order-legacy-fc-tools-flows.yaml" \
   --format html-detailed \
   --output "iOS/reports/legacy-tools-test.html"  \
-  iOS/Flows/legacy-tools/
+  iOS/flows/legacy-tools/
 
 echo "📊 ¡Pruebas terminadas! Extrayendo versión real de la app..."
 

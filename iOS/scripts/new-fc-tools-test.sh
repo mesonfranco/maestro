@@ -23,7 +23,7 @@ echo "🚀 Iniciando la suite de pruebas en el dispositivo: $DEVICE_ID"
 maestro --device "$DEVICE_ID" test --config "iOS/configs/config-order-new-fc-tools-flows.yaml" \
   --format html-detailed \
   --output "iOS/reports/new-fc-tools-test.html"  \
-  iOS/Flows/new-fc-tools/
+  iOS/flows/new-fc-tools/
 
 echo "📊 ¡Pruebas terminadas! Extrayendo versión real de la app..."
 
