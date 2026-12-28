@@ -8,3 +8,21 @@ env:
 - inputText: ${PROJECT_NAME}
 - tapOn: "Back"
 - tapOn: "CREATE PROJECT"
+- assertVisible:
+    text: "Studio"
+- assertVisible: "Brush"
+- assertVisible: "Move"
+- assertVisible: "Eraser"
+- assertVisible: "Lasso"
+- assertVisible: "Color Fill"
+- assertVisible: "Text"
+- assertVisible: "More options"
+- assertVisible: "Layer"
+- assertVisible:
+    id: "timelinePlayAction"
+- assertVisible: "Undo"
+- assertVisible: "Redo"
+- assertVisible: "Copy"
+- assertVisible: "Paste"
+- assertVisible: "Image/Video"
+- assertVisible: "Add audio"

@@ -7,6 +7,9 @@ appId: com.vblast.flipaclip
 - tapOn: "Studio"
 - tapOn: "ic plus 16"
 - tapOn: "Audio track"
+- extendedWaitUntil:
+    visible: "ic plus 16"
+    timeout: 50000  
 - tapOn:
     text: "ic plus 16"
     index: 1

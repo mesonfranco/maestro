@@ -1,0 +1,52 @@
+appId: com.vblast.flipaclip
+env:
+    PROJECT: "New FlipaClip Project"
+---
+- launchApp: com.vblast.flipaclip
+- tapOn:
+    id: "navCreateProjectBackground"
+- tapOn: "Name your animation"
+- inputText: ${PROJECT}
+- tapOn: "Back"
+- tapOn: "CREATE PROJECT"
+- tapOn: "Layer"
+- tapOn:
+    id: "addLayerButton"
+- tapOn:
+    point: 50%,50%
+- assertVisible: "Layer 2"
+- repeat:
+    times: 11
+    commands:
+      - swipe:
+          start: 20%,40%
+          end:   75%,40%
+          duration: 400
+      - swipe:
+            start: 75%,40%
+            end: 75%,65%
+            duration: 400
+      - swipe:
+            start: 75%,65%
+            end: 20%,65%
+            duration: 400 
+      - swipe:
+            start: 20%,65%
+            end: 20%,40%
+            duration: 400 
+      - tapOn:
+            id: "addFrame"
+- tapOn:
+    id: "timelinePlayAction"
+- assertVisible: "Tap on screen to stop"
+- tapOn:
+    point: 50%,50%
+- assertVisible: "Studio"
+- tapOn: "Share"
+- tapOn: "MAKE MOVIE"
+- assertVisible: "Share"
+- assertVisible: "Preview"
+- assertVisible: "Upload"
+- assertVisible: "YouTube"
+- assertVisible: "TikTok"
+- assertVisible: "More"

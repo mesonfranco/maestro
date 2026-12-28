@@ -8,6 +8,6 @@ appId: com.vblast.flipaclip
 - assertVisible: "HARMONY"
 - assertVisible: "VALUE"
 - assertVisible: "SWATCH"
-- assertVisible: "Eye dropper"
+- assertVisible: "Eyedropper"
 - assertVisible: "Add preset"
 - tapOn: "Close"

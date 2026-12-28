@@ -1,0 +1,23 @@
+appId: com.vblast.flipaclip
+---
+- launchApp: com.vblast.flipaclip
+- tapOn: "Settings"
+- tapOn: "App Settings"
+- tapOn: "Animation Editor"
+- runFlow: 
+    when: 
+        visible:
+          id: "switch_button"
+          checked: true
+    commands: 
+        - tapOn:
+            id: "switch_button"
+- tapOn: "SWITCH BACK"
+- assertVisible:
+    id: "switch_button"
+    checked: false
+- tapOn: "Legacy V1"
+- tapOn: "Back"
+- tapOn: "Back"
+- tapOn: "Back"
+- assertVisible: "Projects"
